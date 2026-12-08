@@ -1,0 +1,1 @@
+A progression tracker for Red Dead Redemption 2 story mode. Work in progress
